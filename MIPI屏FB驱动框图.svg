@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.0//EN" "http://www.w3.org/TR/2001/PR-SVG-20010719/DTD/svg10.dtd">
+<svg width="76cm" height="44cm" viewBox="259 214 1502 867" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g>
+    <rect style="fill: #ffffff" x="260" y="220" width="1060" height="860"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="260" y="220" width="1060" height="860"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="420" y="600" width="800" height="380"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="420" y="600" width="800" height="380"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="498" y="382" width="300" height="166"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="498" y="382" width="300" height="166"/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="501" y="372">
+    <tspan x="501" y="372">QT应用</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="498" y="715.7" width="300" height="166"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="498" y="715.7" width="300" height="166"/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="500" y="700">
+    <tspan x="500" y="700">横屏FB</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="1020" y="660" width="163.1" height="277.4"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1020" y="660" width="163.1" height="277.4"/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1020" y="640">
+    <tspan x="1020" y="640">竖屏FB</tspan>
+  </text>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="648,548 648,549 648,714.7 648,705.964 "/>
+    <polygon style="fill: #000000" points="648,713.464 653,723.464 648,720.964 643,723.464 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="648,713.464 653,723.464 648,720.964 643,723.464 "/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="660" y="580">
+    <tspan x="660" y="580">/dev/fb0</tspan>
+  </text>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="798,798.7 799,798.7 1019,798.7 1010.26,798.7 "/>
+    <polygon style="fill: #000000" points="1017.76,798.7 1027.76,793.7 1025.26,798.7 1027.76,803.7 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1017.76,798.7 1027.76,793.7 1025.26,798.7 1027.76,803.7 "/>
+  </g>
+  <text font-size="24.0901" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="280" y="240">
+    <tspan x="280" y="240">PS</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="1420" y="220" width="120" height="860"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1420" y="220" width="120" height="860"/>
+  </g>
+  <text font-size="24.0901" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1440" y="240">
+    <tspan x="1440" y="240">PL</tspan>
+  </text>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1183.1,798.7 1301.05,798.7 1301.05,650 1409.26,650 "/>
+    <polygon style="fill: #000000" points="1416.76,650 1406.76,655 1409.26,650 1406.76,645 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1416.76,650 1406.76,655 1409.26,650 1406.76,645 "/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1240" y="820">
+    <tspan x="1240" y="820">AXI_HP</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="1060" y="415" width="60" height="100"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1060" y="415" width="60" height="100"/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1040" y="400">
+    <tspan x="1040" y="400">AXI_GPIO控制器驱动</tspan>
+  </text>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="798,465 799,465 1059,465 1050.26,465 "/>
+    <polygon style="fill: #000000" points="1057.76,465 1067.76,460 1065.26,465 1067.76,470 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1057.76,465 1067.76,460 1065.26,465 1067.76,470 "/>
+  </g>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1120,465 1269.5,465 1269.5,650 1409.26,650 "/>
+    <polygon style="fill: #000000" points="1416.76,650 1406.76,655 1409.26,650 1406.76,645 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1416.76,650 1406.76,655 1409.26,650 1406.76,645 "/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1240" y="440">
+    <tspan x="1240" y="440">AXI_GP</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="1640" y="220" width="120" height="860"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1640" y="220" width="120" height="860"/>
+  </g>
+  <text font-size="24.0901" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1640" y="240">
+    <tspan x="1640" y="240">MIPI竖屏</tspan>
+  </text>
+  <g>
+    <polyline style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1540,650 1590,650 1590,650 1630.26,650 "/>
+    <polygon style="fill: #000000" points="1637.76,650 1627.76,655 1630.26,650 1627.76,645 "/>
+    <polygon style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" points="1637.76,650 1627.76,655 1630.26,650 1627.76,645 "/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1560" y="640">
+    <tspan x="1560" y="640">MIPI</tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="440" y="620">
+    <tspan x="440" y="620">FB驱动</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="1440" y="400" width="60" height="100"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1440" y="400" width="60" height="100"/>
+  </g>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1440" y="380">
+    <tspan x="1440" y="380">AXI_GPIO IP核</tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1440" y="560">
+    <tspan x="1440" y="560">MIPI DSI IP核</tspan>
+  </text>
+  <text font-size="12.7998" style="fill: #000000;text-anchor:start;font-family:sans-serif;font-style:normal;font-weight:normal" x="1440" y="760">
+    <tspan x="1440" y="760">MIPI DPHY IP核</tspan>
+  </text>
+  <g>
+    <rect style="fill: #ffffff" x="1440" y="580" width="60" height="100"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1440" y="580" width="60" height="100"/>
+  </g>
+  <g>
+    <rect style="fill: #ffffff" x="1440" y="780" width="60" height="100"/>
+    <rect style="fill: none; fill-opacity:0; stroke-width: 2; stroke: #000000" x="1440" y="780" width="60" height="100"/>
+  </g>
+</svg>
