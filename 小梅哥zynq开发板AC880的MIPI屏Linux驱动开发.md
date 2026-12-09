@@ -175,12 +175,7 @@ static void nebula_fb_rotate(struct work_struct *work)
 
 ```
 
-注意，旋转的关键是不能简单的交换x y坐标，还要做一个类似于`求补`的操作，即
-```math
-x' = Y - y
-
-y' = x
-```
+注意，旋转的关键是不能简单的交换x y坐标，还要做一个类似于`求补`的操作，即$x' = Y - y$，$y' = x$
 
 注意2，定时任务我是通过delayed_work来实现的，因此container_of宏函数的member参数要写成rotate_work.work而不是简单的rotate_work
 
