@@ -13,6 +13,7 @@ MIPI示例工程只给PS端提供vitis版本的应用+驱动程序，没有Linux
 将PL端封装成一个Linux frame buffer设备，上层GUI应用（例如Xorg）通过Linux提供的`/dev/fb0`设备文件接口进行访问。
 
 # 实现方案
+![MIPI屏FB驱动框图](MIPI屏FB驱动框图.svg)
 
 ## 使用axi_gpio的Linux驱动自带的sysfs接口使能MIPI输出
 
