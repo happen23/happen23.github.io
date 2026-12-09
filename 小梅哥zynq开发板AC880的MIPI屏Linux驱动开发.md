@@ -178,6 +178,7 @@ static void nebula_fb_rotate(struct work_struct *work)
 注意，旋转的关键是不能简单的交换x y坐标，还要做一个类似于`求补`的操作，即
 ```math
 x' = Y - y
+
 y' = x
 ```
 
