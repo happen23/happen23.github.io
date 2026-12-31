@@ -7,3 +7,5 @@ used to write blogs at [CSDN](https://blog.csdn.net/happen23)
 2026.11.24 [小梅哥zynq开发板AC880的SD卡固化](小梅哥zynq开发板AC880的SD卡固化.md)
 
 2026.12.09 [小梅哥zynq开发板AC880的MIPI屏Linux驱动开发](小梅哥zynq开发板AC880的MIPI屏Linux驱动开发.md)
+
+2026.12.31 [小梅哥zynq开发板AC880的呼吸灯独立实现](小梅哥zynq开发板AC880的呼吸灯独立实现.md)
