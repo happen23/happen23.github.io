@@ -32,12 +32,43 @@ module led_breathe(
     always@(posedge clk or negedge reset_n)
     if (!reset_n) begin
         counter <= 1'd0;
-        duty_idx <= 3'b0;
-        state <= 5'h00;
-        led <= 1'b0;
         period <= PERIOD/25;
     end
-    else begin
+    else
+        counter <= (counter % period == period -1) ? 1'd0 : counter + 1'd1;
+    
+    always@(posedge clk or negedge reset_n)
+    if (!reset_n) begin
+        duty_idx <= 1'd0;
+    end
+    else if (counter % period == period -1)
+        duty_idx <= (duty_idx == 4) ? 1'd0 : duty_idx + 1'd1;
+        
+    always@(posedge clk or negedge reset_n)
+    if (!reset_n) begin
+        state <= 5'h00;
+    end
+    else if (counter % period == period -1 && duty_idx == 4'h4) begin
+        case (state)
+            5'h00: state <= 5'h01;
+            5'h01: state <= 5'h02;
+            5'h02: state <= 5'h03;
+            5'h03: state <= 5'h04;
+            5'h04: state <= 5'h05;
+            5'h05: state <= 5'h14;
+            5'h14: state <= 5'h13;
+            5'h13: state <= 5'h12;
+            5'h12: state <= 5'h11;
+            5'h11: state <= 5'h00;
+            default: state <= 5'h00;
+        endcase
+    end
+    
+    always@(posedge clk or negedge reset_n)
+    if (!reset_n) begin
+        led <= 1'b0;
+    end
+    else if (counter % period == 0)
         case (state)
             5'h00: led <= 1'b0;
             5'h01: led <= (duty_idx < 4'h4) ? 1'b0 : 1'b1;
@@ -51,27 +82,6 @@ module led_breathe(
             5'h11: led <= (duty_idx < 4'h1) ? 1'b1 : 1'b0;
             default: led <= 1'b0;
         endcase
-        counter <= (counter == PERIOD * 2 -1) ? 1'd0 : counter + 1'd1;
-        if (counter % period == 0) begin
-            if (duty_idx == 4'h4) begin
-                duty_idx <= 3'b0;
-                case (state)
-                    5'h00: state <= 5'h01;
-                    5'h01: state <= 5'h02;
-                    5'h02: state <= 5'h03;
-                    5'h03: state <= 5'h04;
-                    5'h04: state <= 5'h05;
-                    5'h05: state <= 5'h14;
-                    5'h14: state <= 5'h13;
-                    5'h13: state <= 5'h12;
-                    5'h12: state <= 5'h11;
-                    5'h11: state <= 5'h00;
-                    default: led <= 1'b0;
-                endcase
-            end else
-                duty_idx <= duty_idx + 3'h1;
-        end
-    end
 
 endmodule
 ```
